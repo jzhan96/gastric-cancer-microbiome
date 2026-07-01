@@ -1,0 +1,21 @@
+# Raw FASTQ files (too large for GitHub)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# QIIME 2 artifacts and visualizations
+*.qza
+*.qzv
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large intermediate files
+*.biom

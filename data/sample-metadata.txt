@@ -1,0 +1,311 @@
+sample id	Gender	Age	Site	Histopathology	Lauren Typing	H. pylori status                                 13 C-urea breath test	Height (m)	Weight (kg)	BMI  (kg/m2)	Blood glucose (mmol/L)	Total cholesterol (mmol/L)	Triglyceride (mmol/L)
+ERR2596977	male	59	gastric body	Normal gastric mucosa 		Negative	1.74	73	24	5.05	3.33	0.78
+ERR2596979	female	62	gastric body	Non-cardia	Diffused type	Negative	1.65	61	22.4	3.98	4.55	1.43
+ERR2596981	female	45	gastric body	Cardia	Mixed type	Negative	1.66	63	22.9	5.99	4.43	1.34
+ERR2596983	female	59	gastric antrum	Non-cardia	Diffused type	Positive	1.64	63.5	23.6	4.31	4.03	1.02
+ERR2596987	male	60	lesion 	Cardia	Mixed type	Negative	1.75	66	21.6	4.88	4.11	1.13
+ERR2596992	male	28	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Positive	1.74	61	20.1	5.17	4.03	0.98
+ERR2596999	male	59	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Positive	1.78	68	21.5	3.85	3.66	0.68
+ERR2597001	male	28	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Positive	1.74	61	20.1	5.17	4.03	0.98
+ERR2597002	female	52	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.56	55	22.6	5.01	3.5	0.82
+ERR2597004	female	65	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.63	60	22.6	4.42	4.48	1.42
+ERR2597006	male	76	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.78	65	20.5	3.67	3.16	0.82
+ERR2597007	female	62	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Positive	1.65	56.5	20.8	4.28	3.41	0.87
+ERR2597009	female	78	lesion	Gastric low-grade IN		Negative	1.71	68	23.3	5.33	4.33	1.28
+ERR2597011	male	58	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.76	70	22.6	5.59	3.83	1.41
+ERR2597013	male	63	lesion	Gastric low-grade IN		Negative	1.74	71	23.5	5.71	3.13	1.25
+ERR2597015	female	55	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.56	55	22.6	5.59	4.25	1.36
+ERR2597017	male	61	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.73	66	22.1	4.67	3.72	0.92
+ERR2597023	male	56	gastric body	Gastric high-grade IN		Positive	1.65	60	22	4.58	4.67	0.85
+ERR2597027	female	61	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.62	63	24	5.3	4.52	1.15
+ERR2597028	female	52	gastric body	Gastric mucosal chronic inflammation accompanying IM		Positive	1.65	61	22.4	4.92	4.12	0.92
+ERR2597030	female	33	gastric antrum	Normal gastric mucosa 		Negative	1.59	57	22.6	3.98	3.87	0.85
+ERR2597033	male	52	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.74	67	22.1	3.99	3.66	0.87
+ERR2597035	male	67	gastric body	Gastric mucosal chronic inflammation accompanying IM		Positive	1.76	72	23.2	5.44	5.02	1.21
+ERR2597036	male	51	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.76	69	22.3	4.87	4.88	0.73
+ERR2597039	male	56	gastric antrum	Gastric low-grade IN		Negative	1.68	60	21.3	3.81	4.25	1.32
+ERR2597047	male	65	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.8	70	21.6	3.96	3.45	1.55
+ERR2597049	male	63	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Positive	1.8	67.5	20.8	4.42	3.57	0.76
+ERR2597050	female	26	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.67	56	20.1	4.36	4.8	1.42
+ERR2597052	male	75	gastric body	Cardia	Mixed type	Negative	1.78	64	20.2	4.32	3.61	0.66
+ERR2597053	female	46	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.63	51	19.2	4.12	4.18	1.11
+ERR2596973	male	45	lesion 	Non-cardia	Diffused type	Negative	1.73	68.5	22.9	5.54	4.19	1.08
+ERR2596974	male	55	lesion 	Cardia	Mixed type	Positive	1.76	69	22.3	5.33	3.55	1.22
+ERR2596975	male	53	gastric body	Gastric mucosal chronic inflammation accompanying IM		Positive	1.82	80	24.2	4.69	3.31	1.17
+ERR2596976	male	64	gastric body	Normal gastric mucosa 		Negative	1.73	62	20.7	5.4	4.56	1.42
+ERR2596978	female	63	gastric body	Gastric mucosal chronic inflammation accompanying IM		Positive	1.66	55	20	4.53	3.87	1.41
+ERR2596980	female	54	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.63	57	21.5	4.5	3.65	1.45
+ERR2596986	female	63	lesion	Gastric low-grade IN		Negative	1.73	60	20	3.9	3.41	1.01
+ERR2596988	male	64	gastric body	Cardia	Mixed type	Negative	1.74	65	21.5	4.43	3.55	0.78
+ERR2596989	female	43	gastric body	Non-cardia	Diffused type	Positive	1.63	62	23.3	3.45	4.01	1.01
+ERR2596990	female	34	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.63	60	22.6	4.1	4.01	0.71
+ERR2596991	female	52	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.56	55	22.6	5.01	3.5	0.82
+ERR2596994	female	62	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Positive	1.65	56.5	20.8	4.28	3.41	0.87
+ERR2596995	male	76	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.78	65	20.5	3.67	3.16	0.82
+ERR2596996	female	65	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.63	60	22.6	4.42	4.48	1.42
+ERR2596997	male	45	gastric body	Non-cardia	Diffused type	Negative	1.73	68.5	22.9	5.54	4.19	1.08
+ERR2597005	female	65	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.61	55	21.2	4.02	3.87	0.88
+ERR2597008	male	65	gastric antrum	Gastric high-grade IN		Positive	1.68	63	22.3	4.74	4.05	0.84
+ERR2597010	male	59	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Positive	1.78	68	21.5	3.85	3.66	0.68
+ERR2597016	female	61	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Positive	1.61	55	21.2	4.51	4.46	1.33
+ERR2597020	male	54	gastric body	Gastric high-grade IN		Positive	1.71	70	23.9	3.77	3.22	0.68
+ERR2597025	male	77	gastric antrum	Gastric low-grade IN		Positive	1.78	75	23.7	4.92	3.39	1.08
+ERR2597026	male	59	gastric body	Gastric high-grade IN		Positive	1.75	70	22.9	4.78	3.39	1.01
+ERR2597029	male	47	gastric body	Gastric mucosal chronic inflammation accompanying IM		Positive	1.78	71	22.4	4.75	3.33	0.86
+ERR2597034	male	74	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.73	60	20	5.62	4.34	0.99
+ERR2597038	female	70	gastric antrum	Gastric high-grade IN		Negative	1.55	52	21.6	5.7	3.23	0.62
+ERR2597041	male	49	lesion 	Non-cardia	Diffused type	Positive	1.74	67	22.1	6.18	4.21	1.59
+ERR2597044	male	28	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Positive	1.76	67	21.6	4.87	3.98	1.02
+ERR2597045	female	74	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.56	55	22.6	5.03	3.86	0.87
+ERR2597051	male	53	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Positive	1.79	69	21.5	5.19	3.65	1.21
+ERR2596982	male	79	lesion 	Cardia	Mixed type	Negative	1.78	62	19.6	3.44	3.89	0.73
+ERR2597056	female	51	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.65	60	22	4.28	4.21	0.99
+ERR2597060	male	76	lesion 	Non-cardia	Diffused type	Negative	1.72	67	22.6	4.15	3.82	1.04
+ERR2596984	male	31	lesion 	Non-cardia	Intestinal type	Positive	1.8	72.5	22.4	5.11	4.43	1.02
+ERR2597062	female	61	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.62	63	24	5.3	4.52	1.15
+ERR2596985	male	64	lesion 	Non-cardia	Diffused type	Positive	1.76	63	20.3	4.67	4.02	0.88
+ERR2597073	male	67	gastric body	Normal gastric mucosa 		Negative	1.77	74	23.6	4.56	3.65	1.53
+ERR2596993	female	29	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.67	57	20.4	4.49	3.73	1.3
+ERR2596998	male	58	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.76	70	22.6	5.59	3.83	1.41
+ERR2597081	male	55	gastric body	Cardia	Mixed type	Positive	1.76	69	22.3	5.33	3.55	1.22
+ERR2597000	female	29	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.67	57	20.4	4.49	3.73	1.3
+ERR2597084	female	78	gastric antrum	Gastric low-grade IN		Negative	1.71	68	23.3	5.33	4.33	1.28
+ERR2597003	female	34	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.63	60	22.6	4.1	4.01	0.71
+ERR2597088	male	66	lesion 	Cardia	Intestinal type	Negative	1.74	63	20.8	4.58	4.52	0.76
+ERR2597012	male	55	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.72	70	23.7	4.87	4.48	0.62
+ERR2597014	female	54	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.64	58	21.6	4.33	3.27	1.19
+ERR2597090	male	65	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.8	70	21.6	3.96	3.45	1.55
+ERR2597018	male	80	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Positive	1.75	63	20.6	3.98	4.24	1.11
+ERR2597019	male	59	lesion	Gastric low-grade IN		Positive	1.7	68	23.5	4.61	4.62	0.93
+ERR2597094	male	67	gastric antrum	Gastric high-grade IN		Negative	1.72	70	23.7	4.59	3.69	1.39
+ERR2597021	male	76	gastric body	Non-cardia	Diffused type	Negative	1.72	67	22.6	4.15	3.82	1.04
+ERR2597022	male	63	gastric antrum	Gastric low-grade IN		Negative	1.74	71	23.5	5.71	3.13	1.25
+ERR2597095	female	62	gastric body	Normal gastric mucosa 		Negative	1.6	60	23.4	5.18	3.66	1.22
+ERR2597024	male	59	gastric antrum	Gastric low-grade IN		Positive	1.7	68	23.5	4.61	4.62	0.93
+ERR2597031	male	56	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.76	72	23.2	4.4	3.56	1.02
+ERR2597097	male	60	gastric antrum	Gastric high-grade IN		Positive	1.7	66	22.8	5.27	3.64	1.22
+ERR2597032	female	45	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.66	60	21.8	4.97	3.48	0.76
+ERR2597037	male	58	gastric body	Non-cardia	Mixed type	Negative	1.73	68	22.7	5.78	3.82	0.87
+ERR2597040	female	62	gastric body	Normal gastric mucosa 		Negative	1.6	58	22.7	5.76	3.77	1.54
+ERR2597105	female	43	gastric antrum	Non-cardia	Diffused type	Positive	1.63	62	23.3	3.45	4.01	1.01
+ERR2597042	male	68	lesion 	Cardia	Mixed type	Positive	1.68	56	19.8	5.12	4.93	0.46
+ERR2597043	female	33	gastric body	Non-cardia	Mixed type	Positive	1.74	68	22.5	5.12	4.31	1.42
+ERR2597107	male	53	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Positive	1.82	80	24.2	4.69	3.31	1.17
+ERR2597046	male	59	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.72	65	22	4.76	4.11	0.98
+ERR2597048	female	33	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.61	62	23.9	4.67	3.61	0.96
+ERR2597109	male	60	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Positive	1.76	70.5	22.8	5.2	3.31	1.21
+ERR2597055	female	76	gastric body	Non-cardia	Mixed type	Positive	1.63	62	23.3	4.99	3.74	0.75
+ERR2597111	female	51	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.65	60	22	4.28	4.21	0.99
+ERR2597057	female	62	lesion 	Non-cardia	Diffused type	Negative	1.65	61	22.4	3.98	4.55	1.43
+ERR2597063	female	76	lesion 	Non-cardia	Mixed type	Positive	1.63	62	23.3	4.99	3.74	0.75
+ERR2597112	female	69	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.61	58	22.4	4.86	3.47	1.02
+ERR2597064	female	33	lesion 	Non-cardia	Mixed type	Positive	1.74	68	22.5	5.12	4.31	1.42
+ERR2597065	male	62	gastric body	Gastric high-grade IN		Negative	1.7	65	22.5	4.91	3.77	1.22
+ERR2597116	male	69	lesion 	Gastric high-grade IN		Negative	1.6	58	22.7	4.66	3.46	1.17
+ERR2597069	male	51	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.76	69	22.3	4.87	4.88	0.73
+ERR2597070	male	67	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Positive	1.76	72	23.2	5.44	5.02	1.21
+ERR2597122	female	46	gastric body	Cardia	Mixed type	Positive	1.64	61	22.7	5.42	4.52	1.55
+ERR2597071	male	74	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.73	60	20	5.62	4.34	0.99
+ERR2597126	male	56	gastric body	Gastric low-grade IN		Positive	1.68	63	22.3	4.39	3.52	0.83
+ERR2597072	male	52	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.74	67	22.1	3.99	3.66	0.87
+ERR2597054	male	50	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.77	65	20.7	4.74	3.49	1.03
+ERR2597134	male	53	gastric antrum	Gastric high-grade IN		Positive	1.8	77	23.8	4.79	3.22	0.64
+ERR2597075	male	75	gastric antrum	Cardia	Mixed type	Negative	1.78	64	20.2	4.32	3.61	0.66
+ERR2597076	male	60	gastric body	Cardia	Mixed type	Negative	1.75	66	21.6	4.88	4.11	1.13
+ERR2597135	male	69	gastric antrum	Gastric high-grade IN		Negative	1.6	58	22.7	4.66	3.46	1.17
+ERR2597058	male	66	gastric body	Gastric high-grade IN		Positive	1.68	53	18.8	5.6	4.63	1.27
+ERR2597077	male	66	gastric body	Cardia	Intestinal type	Negative	1.74	63	20.8	4.58	4.52	0.76
+ERR2597078	male	68	gastric body	Cardia	Mixed type	Positive	1.68	56	19.8	5.12	4.93	0.46
+ERR2597139	male	64	gastric antrum	Non-cardia	Mixed type	Positive	1.77	70	22.3	5.31	3.78	0.67
+ERR2597059	female	45	lesion 	Cardia	Mixed type	Negative	1.66	63	22.9	5.99	4.43	1.34
+ERR2597080	male	49	gastric body	Non-cardia	Diffused type	Positive	1.74	67	22.1	6.18	4.21	1.59
+ERR2597082	male	53	lesion 	Gastric high-grade IN		Positive	1.8	77	23.8	4.79	3.22	0.64
+ERR2597140	male	75	lesion 	Cardia	Mixed type	Negative	1.78	64	20.2	4.32	3.61	0.66
+ERR2597061	male	76	lesion 	Non-cardia	Mixed type	Negative	1.7	60	20.8	5.44	3.67	0.59
+ERR2597086	male	48	gastric body	Gastric high-grade IN		Negative	1.73	70	23.4	4.82	4.03	0.91
+ERR2597089	male	61	gastric body	Normal gastric mucosa 		Negative	1.77	74	23.6	5.05	4.01	1.23
+ERR2597091	male	49	gastric body	Normal gastric mucosa 		Negative	1.75	69	22.5	4.27	4.16	1.37
+ERR2597154	female	61	gastric body	Gastric mucosal chronic inflammation accompanying IM		Positive	1.61	55	21.2	4.51	4.46	1.33
+ERR2597066	male	56	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.76	72	23.2	4.4	3.56	1.02
+ERR2597096	male	50	gastric antrum	Gastric high-grade IN		Positive	1.7	60	20.8	5.02	3.61	1.33
+ERR2597098	female	45	gastric antrum	Cardia	Mixed type	Negative	1.66	63	22.9	5.99	4.43	1.34
+ERR2597067	female	43	lesion 	Non-cardia	Diffused type	Positive	1.63	62	23.3	3.45	4.01	1.01
+ERR2597102	female	33	gastric antrum	Non-cardia	Mixed type	Positive	1.74	68	22.5	5.12	4.31	1.42
+ERR2597158	male	59	gastric antrum	Gastric high-grade IN		Positive	1.75	70	22.9	4.78	3.39	1.01
+ERR2597103	male	76	gastric antrum	Non-cardia	Mixed type	Negative	1.7	60	20.8	5.44	3.67	0.59
+ERR2597068	male	60	gastric body	Gastric mucosal chronic inflammation accompanying IM		Positive	1.76	70.5	22.8	5.2	3.31	1.21
+ERR2597104	male	58	gastric antrum	Non-cardia	Mixed type	Negative	1.73	68	22.7	5.78	3.82	0.87
+ERR2597106	male	52	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.78	76	24	4.76	4.59	1.67
+ERR2597074	male	64	gastric body	Non-cardia	Diffused type	Positive	1.76	63	20.3	4.67	4.02	0.88
+ERR2597161	female	70	gastric body	Non-cardia	Diffused type	Negative	1.55	48	20	4.54	3.99	1.22
+ERR2597108	female	75	gastric antrum	Gastric low-grade IN		Positive	1.62	55	21	4.94	4.11	1.4
+ERR2597114	male	64	gastric body	Non-cardia	Mixed type	Positive	1.77	70	22.3	5.31	3.78	0.67
+ERR2597079	male	62	lesion	Gastric low-grade IN		Positive	1.68	61	21.6	4.61	3.58	1.42
+ERR2597117	male	34	gastric body	Non-cardia	Diffused type	Positive	1.7	67	23.2	5.02	3.44	1.21
+ERR2597162	female	70	gastric body	Gastric high-grade IN		Negative	1.55	52	21.6	5.7	3.23	0.62
+ERR2597118	male	59	gastric body	Gastric low-grade IN		Positive	1.7	68	23.5	4.61	4.62	0.93
+ERR2597083	female	33	gastric body	Normal gastric mucosa 		Negative	1.59	57	22.6	3.98	3.87	0.85
+ERR2597124	male	80	gastric body	Gastric mucosal chronic inflammation accompanying IM		Positive	1.75	63	20.6	3.98	4.24	1.11
+ERR2597166	male	60	gastric body	Gastric high-grade IN		Positive	1.7	66	22.8	5.27	3.64	1.22
+ERR2597127	male	66	gastric antrum	Gastric high-grade IN		Positive	1.68	53	18.8	5.6	4.63	1.27
+ERR2597169	female	50	gastric antrum	Normal gastric mucosa 		Negative	1.65	60	22	5	4.22	0.88
+ERR2597128	male	68	lesion 	Cardia	Intestinal type	Positive	1.72	67	22.6	4.57	4.59	1.44
+ERR2597170	female	45	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.66	60	21.8	4.97	3.48	0.76
+ERR2597085	male	46	gastric body	Normal gastric mucosa 		Negative	1.82	75	22.6	4.72	4.03	1.32
+ERR2597171	female	57	gastric antrum	Normal gastric mucosa 		Negative	1.64	55	20.5	4.98	4.33	1.22
+ERR2597175	male	65	gastric body	Gastric high-grade IN		Positive	1.68	63	22.3	4.74	4.05	0.84
+ERR2597087	male	56	lesion	Gastric low-grade IN		Negative	1.68	60	21.3	3.81	4.25	1.32
+ERR2597130	female	60	gastric antrum	Gastric high-grade IN		Positive	1.62	58	22.1	5.53	4.39	0.82
+ERR2597183	male	31	gastric antrum	Non-cardia	Intestinal type	Positive	1.8	72.5	22.4	5.11	4.43	1.02
+ERR2597186	male	52	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.78	76	24	4.76	4.59	1.67
+ERR2597188	male	68	gastric antrum	Cardia	Mixed type	Positive	1.68	56	19.8	5.12	4.93	0.46
+ERR2597189	male	50	lesion	Gastric high-grade IN		Positive	1.7	60	20.8	5.02	3.61	1.33
+ERR2597190	male	60	gastric antrum	Cardia	Mixed type	Negative	1.75	66	21.6	4.88	4.11	1.13
+ERR2597193	male	29	gastric body	Normal gastric mucosa 		Negative	1.7	65	22.5	4.77	3.9	1.1
+ERR2597199	male	26	gastric body	Normal gastric mucosa 		Negative	1.72	67	22.7	5.19	3.44	0.77
+ERR2597200	male	48	gastric body	Gastric mucosal chronic inflammation accompanying IM		Positive	1.77	69	22	4.67	3.53	0.8
+ERR2597203	male	53	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.81	76	23.2	4.69	4.12	0.88
+ERR2597204	male	79	gastric body	Cardia	Mixed type	Negative	1.78	62	19.6	3.44	3.89	0.73
+ERR2597092	female	64	gastric antrum	Gastric high-grade IN		Negative	1.69	67	23.5	5.04	3.48	0.87
+ERR2597211	male	62	gastric antrum	Gastric low-grade IN		Positive	1.68	61	21.6	4.61	3.58	1.42
+ERR2597214	male	50	gastric antrum	Normal gastric mucosa 		Negative	1.76	72	23.2	4.88	4.87	1.32
+ERR2597093	male	56	lesion 	Gastric high-grade IN		Positive	1.65	60	22	4.58	4.67	0.85
+ERR2597217	female	42	gastric antrum	Normal gastric mucosa 		Negative	1.63	53	20	5.06	3.97	0.94
+ERR2597218	female	20	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.53	52	22.5	4.27	3.38	0.75
+ERR2597099	female	62	gastric antrum	Non-cardia	Diffused type	Negative	1.65	61	22.4	3.98	4.55	1.43
+ERR2597220	male	66	lesion 	Gastric high-grade IN		Positive	1.68	53	18.8	5.6	4.63	1.27
+ERR2597100	female	69	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.61	58	22.4	4.86	3.47	1.02
+ERR2597222	female	52	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.69	61	21.4	4.3	3.92	0.79
+ERR2597226	male	55	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.72	70	23.7	4.87	4.48	0.62
+ERR2597101	female	76	gastric antrum	Non-cardia	Mixed type	Positive	1.63	62	23.3	4.99	3.74	0.75
+ERR2597228	female	60	lesion 	Gastric high-grade IN		Positive	1.62	58	22.1	5.53	4.39	0.82
+ERR2597229	male	48	lesion 	Gastric high-grade IN		Negative	1.73	70	23.4	4.82	4.03	0.91
+ERR2597110	female	62	gastric antrum	Gastric low-grade IN		Positive	1.6	52	20.3	5.02	3.76	1.15
+ERR2597232	female	50	gastric body	Normal gastric mucosa 		Negative	1.65	60	22	5	4.22	0.88
+ERR2597234	male	47	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Positive	1.78	71	22.4	4.75	3.33	0.86
+ERR2597113	male	45	gastric antrum	Non-cardia	Diffused type	Negative	1.73	68.5	22.9	5.54	4.19	1.08
+ERR2597240	female	63	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Positive	1.66	55	20	4.53	3.87	1.41
+ERR2597245	male	65	lesion 	Gastric high-grade IN		Positive	1.68	63	22.3	4.74	4.05	0.84
+ERR2597246	male	49	gastric antrum	Normal gastric mucosa 		Negative	1.75	69	22.5	4.27	4.16	1.37
+ERR2597247	male	67	gastric antrum	Normal gastric mucosa 		Negative	1.77	74	23.6	4.56	3.65	1.53
+ERR2597115	female	59	gastric body	Non-cardia	Diffused type	Positive	1.64	63.5	23.6	4.31	4.03	1.02
+ERR2597251	male	64	gastric antrum	Normal gastric mucosa 		Negative	1.73	62	20.7	5.4	4.56	1.42
+ERR2597132	male	62	gastric antrum	Gastric high-grade IN		Negative	1.7	65	22.5	4.91	3.77	1.22
+ERR2597256	male	59	lesion 	Gastric high-grade IN		Positive	1.75	70	22.9	4.78	3.39	1.01
+ERR2597119	female	38	gastric body	Non-cardia	Diffused type	Positive	1.6	60	23.4	4.82	3.87	1.11
+ERR2597133	female	50	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.68	59	20.9	4.22	4.17	1.55
+ERR2597259	male	46	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.78	68	21.5	5.39	3.48	1.25
+ERR2597136	female	63	gastric body	Gastric low-grade IN		Negative	1.73	60	20	3.9	3.41	1.01
+ERR2597261	male	64	lesion 	Non-cardia	Mixed type	Positive	1.77	70	22.3	5.31	3.78	0.67
+ERR2597120	male	63	gastric body	Gastric low-grade IN		Negative	1.74	71	23.5	5.71	3.13	1.25
+ERR2597137	female	78	gastric body	Gastric low-grade IN		Negative	1.71	68	23.3	5.33	4.33	1.28
+ERR2597264	female	70	lesion 	Non-cardia	Diffused type	Negative	1.55	48	20	4.54	3.99	1.22
+ERR2597138	male	62	gastric body	Gastric low-grade IN		Positive	1.68	61	21.6	4.61	3.58	1.42
+ERR2597266	female	46	lesion 	Cardia	Mixed type	Positive	1.64	61	22.7	5.42	4.52	1.55
+ERR2597121	male	54	gastric body	Cardia	Intestinal type	Positive	1.75	65	21.2	4.86	4.12	1.33
+ERR2597144	female	46	gastric antrum	Non-cardia	Diffused type	Positive	1.62	62	23.6	5.22	4.12	0.98
+ERR2597267	male	34	lesion 	Non-cardia	Diffused type	Positive	1.7	67	23.2	5.02	3.44	1.21
+ERR2597145	female	59	gastric antrum	Non-cardia	Intestinal type	Positive	1.66	64	23.2	4.71	3.89	1.67
+ERR2597123	female	59	gastric body	Non-cardia	Intestinal type	Positive	1.66	64	23.2	4.71	3.89	1.67
+ERR2597146	female	46	gastric antrum	Cardia	Mixed type	Positive	1.64	61	22.7	5.42	4.52	1.55
+ERR2597274	male	50	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.77	65	20.7	4.74	3.49	1.03
+ERR2597147	male	54	gastric antrum	Cardia	Intestinal type	Positive	1.75	65	21.2	4.86	4.12	1.33
+ERR2597275	female	46	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.63	51	19.2	4.12	4.18	1.11
+ERR2597125	female	48	gastric antrum	Normal gastric mucosa 		Negative	1.65	61	22.4	4.68	3.47	1.22
+ERR2597148	female	70	gastric antrum	Non-cardia	Diffused type	Negative	1.55	48	20	4.54	3.99	1.22
+ERR2597150	male	77	gastric body	Gastric low-grade IN		Positive	1.78	75	23.7	4.92	3.39	1.08
+ERR2597129	female	61	gastric antrum	Normal gastric mucosa 		Negative	1.66	57	20.7	4.74	3.46	0.85
+ERR2597278	male	28	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Positive	1.76	67	21.6	4.87	3.98	1.02
+ERR2597279	male	53	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Positive	1.79	69	21.5	5.19	3.65	1.21
+ERR2597131	male	48	gastric antrum	Gastric high-grade IN		Negative	1.73	70	23.4	4.82	4.03	0.91
+ERR2597151	male	39	gastric body	Normal gastric mucosa 		Negative	1.7	63	21.8	5.23	3.48	1.33
+ERR2597152	female	52	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Positive	1.65	61	22.4	4.92	4.12	0.92
+ERR2597141	female	38	gastric antrum	Non-cardia	Diffused type	Positive	1.6	60	23.4	4.82	3.87	1.11
+ERR2597153	male	56	lesion	Gastric low-grade IN		Positive	1.68	63	22.3	4.39	3.52	0.83
+ERR2597142	male	68	gastric antrum	Cardia	Intestinal type	Positive	1.72	67	22.6	4.57	4.59	1.44
+ERR2597157	male	58	lesion 	Non-cardia	Mixed type	Negative	1.73	68	22.7	5.78	3.82	0.87
+ERR2597164	male	24	gastric antrum	Normal gastric mucosa 		Negative	1.78	70	22.1	4.65	3.32	0.76
+ERR2597143	male	34	gastric antrum	Non-cardia	Diffused type	Positive	1.7	67	23.2	5.02	3.44	1.21
+ERR2597165	male	25	gastric antrum	Normal gastric mucosa 		Negative	1.77	68	21.7	5.43	3.29	1.33
+ERR2597149	male	31	gastric body	Non-cardia	Intestinal type	Positive	1.8	72.5	22.4	5.11	4.43	1.02
+ERR2597173	male	46	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.78	68	21.5	5.39	3.48	1.25
+ERR2597174	female	64	gastric body	Gastric high-grade IN		Negative	1.69	67	23.5	5.04	3.48	0.87
+ERR2597155	male	68	gastric body	Cardia	Intestinal type	Positive	1.72	67	22.6	4.57	4.59	1.44
+ERR2597156	male	53	gastric body	Gastric high-grade IN		Positive	1.8	77	23.8	4.79	3.22	0.64
+ERR2597182	male	56	gastric body	Gastric low-grade IN		Negative	1.68	60	21.3	3.81	4.25	1.32
+ERR2597159	male	56	gastric antrum	Gastric low-grade IN		Positive	1.68	63	22.3	4.39	3.52	0.83
+ERR2597184	female	70	lesion 	Gastric high-grade IN		Negative	1.55	52	21.6	5.7	3.23	0.62
+ERR2597185	male	79	gastric antrum	Cardia	Mixed type	Negative	1.78	62	19.6	3.44	3.89	0.73
+ERR2597191	female	48	gastric body	Normal gastric mucosa 		Negative	1.65	61	22.4	4.68	3.47	1.22
+ERR2597160	male	77	lesion	Gastric low-grade IN		Positive	1.78	75	23.7	4.92	3.39	1.08
+ERR2597192	male	56	gastric antrum	Gastric high-grade IN		Positive	1.65	60	22	4.58	4.67	0.85
+ERR2597194	female	50	gastric body	Normal gastric mucosa 		Negative	1.65	60	22	4.65	3.53	1.45
+ERR2597195	female	61	gastric body	Normal gastric mucosa 		Negative	1.66	57	20.7	4.74	3.46	0.85
+ERR2597163	male	67	gastric body	Gastric high-grade IN		Negative	1.72	70	23.7	4.59	3.69	1.39
+ERR2597167	male	50	gastric body	Gastric high-grade IN		Positive	1.7	60	20.8	5.02	3.61	1.33
+ERR2597196	female	42	gastric body	Normal gastric mucosa 		Negative	1.63	53	20	5.06	3.97	0.94
+ERR2597197	male	50	gastric body	Normal gastric mucosa 		Negative	1.81	75	22.9	4.05	4.32	1.4
+ERR2597168	female	45	gastric antrum	Normal gastric mucosa 		Negative	1.62	54	20.6	3.99	3.26	0.77
+ERR2597198	male	50	gastric body	Normal gastric mucosa 		Negative	1.74	71	23.5	5.72	3.95	0.88
+ERR2597172	female	24	gastric antrum	Normal gastric mucosa 		Negative	1.67	60	21.5	4.6	3.65	0.89
+ERR2597208	male	50	gastric antrum	Normal gastric mucosa 		Negative	1.74	71	23.5	5.72	3.95	0.88
+ERR2597176	female	75	gastric body	Gastric low-grade IN		Positive	1.62	55	21	4.94	4.11	1.4
+ERR2597209	female	63	gastric antrum	Gastric low-grade IN		Negative	1.73	60	20	3.9	3.41	1.01
+ERR2597177	male	55	gastric antrum	Cardia	Mixed type	Positive	1.76	69	22.3	5.33	3.55	1.22
+ERR2597210	male	39	gastric antrum	Normal gastric mucosa 		Negative	1.7	63	21.8	5.23	3.48	1.33
+ERR2597178	male	64	lesion 	Cardia	Mixed type	Negative	1.74	65	21.5	4.43	3.55	0.78
+ERR2597216	male	50	gastric antrum	Normal gastric mucosa 		Negative	1.81	75	22.9	4.05	4.32	1.4
+ERR2597219	female	50	gastric antrum	Normal gastric mucosa 		Negative	1.65	60	22	4.65	3.53	1.45
+ERR2597223	female	50	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.68	59	20.9	4.22	4.17	1.55
+ERR2597224	female	20	gastric antrum	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.53	52	22.5	4.27	3.38	0.75
+ERR2597227	male	62	lesion 	Gastric high-grade IN		Negative	1.7	65	22.5	4.91	3.77	1.22
+ERR2597230	female	57	gastric body	Normal gastric mucosa 		Negative	1.64	55	20.5	4.98	4.33	1.22
+ERR2597231	female	54	gastric body	Normal gastric mucosa 		Negative	1.64	59	21.9	4.34	4.23	0.98
+ERR2597235	female	54	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.64	58	21.6	4.33	3.27	1.19
+ERR2597236	female	33	gastric body	Normal gastric mucosa 		Negative	1.63	55	20.7	3.66	4.01	0.78
+ERR2597237	female	24	gastric body	Normal gastric mucosa 		Negative	1.67	60	21.5	4.6	3.65	0.89
+ERR2597238	male	25	gastric body	Normal gastric mucosa 		Negative	1.77	68	21.7	5.43	3.29	1.33
+ERR2597241	female	62	gastric antrum	Normal gastric mucosa 		Negative	1.6	60	23.4	5.18	3.66	1.22
+ERR2597242	female	54	gastric antrum	Normal gastric mucosa 		Negative	1.64	59	21.9	4.34	4.23	0.98
+ERR2597248	female	75	lesion	Gastric low-grade IN		Positive	1.62	55	21	4.94	4.11	1.4
+ERR2597249	female	64	lesion 	Gastric high-grade IN		Negative	1.69	67	23.5	5.04	3.48	0.87
+ERR2597252	male	67	lesion 	Gastric high-grade IN		Negative	1.72	70	23.7	4.59	3.69	1.39
+ERR2597253	male	76	gastric body	Non-cardia	Mixed type	Negative	1.7	60	20.8	5.44	3.67	0.59
+ERR2597255	female	45	gastric body	Normal gastric mucosa 		Negative	1.62	54	20.6	3.99	3.26	0.77
+ERR2597257	male	54	lesion 	Gastric high-grade IN		Positive	1.71	70	23.9	3.77	3.22	0.68
+ERR2597262	male	66	gastric antrum	Cardia	Intestinal type	Negative	1.74	63	20.8	4.58	4.52	0.76
+ERR2597179	male	53	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.81	76	23.2	4.69	4.12	0.88
+ERR2597263	male	54	lesion 	Cardia	Intestinal type	Positive	1.75	65	21.2	4.86	4.12	1.33
+ERR2597268	female	46	lesion 	Non-cardia	Diffused type	Positive	1.62	62	23.6	5.22	4.12	0.98
+ERR2597180	male	54	gastric antrum	Gastric high-grade IN		Positive	1.71	70	23.9	3.77	3.22	0.68
+ERR2597269	female	38	lesion 	Non-cardia	Diffused type	Positive	1.6	60	23.4	4.82	3.87	1.11
+ERR2597270	female	62	lesion	Gastric low-grade IN		Positive	1.6	52	20.3	5.02	3.76	1.15
+ERR2597271	male	66	gastric antrum	Normal gastric mucosa 		Negative	1.8	76	23.5	4.86	3.98	1.33
+ERR2597272	male	50	gastric body	Normal gastric mucosa 		Negative	1.76	72	23.2	4.88	4.87	1.32
+ERR2597282	female	33	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.61	62	23.9	4.67	3.61	0.96
+ERR2597181	female	62	gastric body	Gastric low-grade IN		Positive	1.6	52	20.3	5.02	3.76	1.15
+ERR2597187	male	60	lesion 	Gastric high-grade IN		Positive	1.7	66	22.8	5.27	3.64	1.22
+ERR2597201	female	60	gastric body	Gastric high-grade IN		Positive	1.62	58	22.1	5.53	4.39	0.82
+ERR2597202	female	54	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Negative	1.63	57	21.5	4.5	3.65	1.45
+ERR2597205	male	61	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.73	66	22.1	4.67	3.72	0.92
+ERR2597206	female	33	gastric antrum	Normal gastric mucosa 		Negative	1.63	55	20.7	3.66	4.01	0.78
+ERR2597207	male	26	gastric antrum	Normal gastric mucosa 		Negative	1.72	67	22.7	5.19	3.44	0.77
+ERR2597212	female	17	gastric antrum	Normal gastric mucosa 		Negative	1.68	55	19.5	5.46	4.12	1.28
+ERR2597213	male	29	gastric antrum	Normal gastric mucosa 		Negative	1.7	65	22.5	4.77	3.9	1.1
+ERR2597215	female	26	gastric antrum	Normal gastric mucosa 		Negative	1.55	46	19.2	4.78	3.95	1.28
+ERR2597221	female	52	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.69	61	21.4	4.3	3.92	0.79
+ERR2597225	male	48	gastric antrum	Gastric mucosal chronic inflammation accompanying IM		Positive	1.77	69	22	4.67	3.53	0.8
+ERR2597233	male	49	gastric antrum	Non-cardia	Diffused type	Positive	1.74	67	22.1	6.18	4.21	1.59
+ERR2597239	male	24	gastric body	Normal gastric mucosa 		Negative	1.78	70	22.1	4.65	3.32	0.76
+ERR2597243	male	61	gastric antrum	Normal gastric mucosa 		Negative	1.77	74	23.6	5.05	4.01	1.23
+ERR2597244	male	46	gastric antrum	Normal gastric mucosa 		Negative	1.82	75	22.6	4.72	4.03	1.32
+ERR2597250	male	59	gastric antrum	Normal gastric mucosa 		Negative	1.74	73	24	5.05	3.33	0.78
+ERR2597254	male	64	gastric antrum	Cardia	Mixed type	Negative	1.74	65	21.5	4.43	3.55	0.78
+ERR2597258	female	55	gastric body	Gastric mucosal chronic inflammation accompanying IM		Negative	1.56	55	22.6	5.59	4.25	1.36
+ERR2597260	female	59	lesion 	Non-cardia	Diffused type	Positive	1.64	63.5	23.6	4.31	4.03	1.02
+ERR2597265	female	59	lesion 	Non-cardia	Intestinal type	Positive	1.66	64	23.2	4.71	3.89	1.67
+ERR2597273	male	69	gastric body	Gastric high-grade IN		Negative	1.6	58	22.7	4.66	3.46	1.17
+ERR2597276	male	59	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.72	65	22	4.76	4.11	0.98
+ERR2597277	female	74	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.56	55	22.6	5.03	3.86	0.87
+ERR2597280	female	26	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Negative	1.67	56	20.1	4.36	4.8	1.42
+ERR2597281	male	63	gastric body	Gastric mucosal chronic inflammation with no atrophic change 		Positive	1.8	67.5	20.8	4.42	3.57	0.76
